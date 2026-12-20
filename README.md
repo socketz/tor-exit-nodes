@@ -4,6 +4,7 @@
 
 [![Sync](https://github.com/socketz/tor-exit-nodes/actions/workflows/sync.yml/badge.svg)](https://github.com/socketz/tor-exit-nodes/actions/workflows/sync.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=tor-relays)
 
 ---
 
